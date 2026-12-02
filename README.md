@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Frontier Direct is a direct primary care company providing level‑funded and self‑funded employer health solutions. They build on‑site clinics at no cost, offering transparent pricing with no copays, deductibles, or wait times, aiming to keep employees healthy and reduce healthcare expenses for employers.
+Frontier Direct is a direct primary care company serving level‑funded and self‑funded employers across the United States. It builds on‑site clinics at no cost to employers, offering employees transparent pricing with no copays, deductibles, or wait times. The company focuses on improving employee health outcomes while reducing overall healthcare expenses for businesses.
 
-**Areas:** Direct Primary Care · Primary Care Clinics · Healthcare Navigation
+**Areas:** Direct Primary Care · Employer Health · Clinics · Specialty Referral Navigation · Medication Delivery
 
 ## Frontier Direct on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Frontier Direct is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- [Frontier Direct GraphQL API](https://apis.io/apis/frontierdirectcare/frontier-direct-graphql-api/) — GraphQL API for Frontier Direct services
+- [Frontier Direct API](https://apis.io/apis/frontierdirectcare/frontier-direct-api/) — GraphQL API for Frontier Direct services
 
 ### Published properties
 
@@ -92,20 +92,21 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://frontierdirect.com)
-- [Blog](https://blog.frontierdirect.com/)
+- [Documentation](https://frontierdirect.com/about-us)
+- [Blog](https://blog.frontierdirect.com)
 - [Privacy policy](https://frontierdirect.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 9.8** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 15.2** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Contract governance | 16.4 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 19.0 |
 | Access clarity | 14.9 |
 
 **Agent readiness 3.0** — human-only
@@ -139,7 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.0** — Health
+**Regulatory alignment 10.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/frontierdirectcare/](https://apis.io/providers/frontierdirectcare/).
 
